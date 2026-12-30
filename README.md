@@ -3,12 +3,12 @@ Simple starboard Discord bot written in Rust.
 
 ## Features
 - Nice looking star messages using Components v2 
-- Up to 10 customizable star emojis, managed from a button panel
+- Up to 10 customizable star emojis
 - Per emoji weights, so a reaction can count for more or less than a whole star
-- Author and reply avatars shown inline, cropped into circles
+- Author and reply avatars shown inline as emojis
 - Live star counts, edited in place as more people react
 - Nice formatting for replies and forwards
-- Support for all kinds of attachments: images, video, files, stickers and voice
+- Support for all kinds of attachments: images, video, files, stickers, forwards, embeds, and voice
 
 ## How to use
 `/config show` - shows current config (available for everyone)<br>
@@ -25,7 +25,7 @@ Simple starboard Discord bot written in Rust.
 
 Prebuilt Windows and Linux binaries are available at [releases](https://github.com/chwair/astrum/releases).
 
-Astrum keeps its config in `data.json` next to the executable, along with a record of the avatar emojis it uploads (up to 1900, least recently used ones are dropped).
+Astrum keeps its config in `data.json` next to the executable, along with IDs of the avatar emojis it uploads (up to 1900, least recently used ones are dropped automatically).
 
 ## License
 MIT
